@@ -16,7 +16,7 @@ const __dirname = path.dirname(__filename);
 app.use(express.static(path.join(__dirname, '../public')));
 
 // Ruta para servir el HTML desde public/page/index.html
-app.get('/pagina', (req, res) => {
+app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, '../public/page/index.html'));
 });
 
