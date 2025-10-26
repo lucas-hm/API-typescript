@@ -1,0 +1,32 @@
+{
+  "name": "api-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.ts",
+    "scripts": {
+      "tsc": "tsc",
+      "start": "nodemon src/index.ts",
+      "test": "echo \"Error: no test specified\" && exit 1"
+    },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucas-hm/API-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/lucas-hm/API-typescript/issues"
+  },
+  "homepage": "https://github.com/lucas-hm/API-typescript#readme",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.4",
+    "@types/node": "^24.9.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "typescript": "^5.9.3"
+  }
+}
